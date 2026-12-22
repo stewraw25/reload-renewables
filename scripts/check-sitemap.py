@@ -16,8 +16,9 @@ EXCLUDED = ("404.html", "our-work.html", "projects.html")
 def main() -> int:
     errors = []
     robots = (ROOT / "robots.txt").read_text(encoding="utf-8")
-    if "Allow: /" not in robots:
-        errors.append("robots.txt is missing Allow: /")
+    # Pre-launch: robots.txt blocks all crawlers until the site is ready to launch.
+    if "Disallow: /\n" not in robots or "Allow: /" in robots:
+        errors.append("robots.txt should Disallow: / while the site is pre-launch")
     if "Sitemap: " + BASE + "sitemap.xml" not in robots:
         errors.append("robots.txt sitemap URL is not the GitHub Pages sitemap")
     if re.search(r"(?i)\bCNAME\b", robots) and "Do not add a CNAME" not in robots:

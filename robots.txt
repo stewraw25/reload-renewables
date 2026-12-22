@@ -1,8 +1,9 @@
 # Reload Renewables & AC — draft GitHub Pages site.
+# Pre-launch: keep crawlers out until the site is ready to launch.
 # Keep this sitemap until the live domain is chosen. Do not add a CNAME here.
 
 User-agent: *
-Allow: /
+Disallow: /
 
 Disallow: /assets/images/custom/backup/
 
