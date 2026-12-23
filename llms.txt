@@ -1,0 +1,48 @@
+# Reload Renewables & AC
+
+> Solar PV, battery storage and air conditioning for homes and businesses in Wrexham, Chester, Mold, Oswestry, Flintshire, Denbighshire and North Wales. Heat pumps are coming soon. Reload Renewables Ltd trades as Reload Renewables & AC and is based at Jubilee Manor, Sun Lane, Wrexham, LL13 9RW. Phone (01978) 809 500. Email hello@reloadrenewables.com. Open Monday to Friday, 8am to 6pm; closed Saturday and Sunday.
+
+Pre-launch note: this is a draft site and is set to noindex until launch. The planned live domain is reloadrenewables.com. URLs below use the current preview address.
+
+## Key facts
+
+- Services: solar installation, battery storage (with solar or on its own), air conditioning, and servicing for existing solar, battery and AC systems. Heat pumps are coming soon.
+- Home solar packages are from-prices, subject to survey: Silver from £8,000, Gold from £10,000, Platinum from £14,000.
+- Quotes use a modelled local yield of about 980 kWh per kWp. The model is not a quote.
+- 0% VAT on most domestic installations until 31 March 2027. Residential 0% VAT is not used on commercial work.
+- Warranty: 6 years on the labour for the complete job, and on most equipment. The solar packages state a 25-year manufacturer panel warranty and a 12-year manufacturer battery warranty.
+- TrustMark registered.
+- Every qualifying installation is signed off and MCS certified through an MCS-certified installer partner, named on the quote. Reload's own MCS certification is awaiting approval.
+- DNO is the grid application, with Scottish Power in this area.
+- Finance is discussed after the survey. Reload is a broker, not the lender.
+- Quotes: solar and battery enquiries use the OpenSolar quotation form on the contact page. Air conditioning starts from a short room video. A written quote comes after a survey.
+
+## Services
+
+- [Solar installation](https://stewraw25.github.io/reload-renewables/solar.html): Solar for homes and businesses, packages and inclusions.
+- [Battery storage](https://stewraw25.github.io/reload-renewables/battery.html): Battery storage with solar or on its own.
+- [Air conditioning](https://stewraw25.github.io/reload-renewables/ac.html): Air conditioning for homes and businesses.
+- [Heat pumps](https://stewraw25.github.io/reload-renewables/heat-pumps.html): Air source heat pumps, coming soon.
+- [Servicing](https://stewraw25.github.io/reload-renewables/services.html): Servicing for solar, battery and air conditioning.
+- [Homes](https://stewraw25.github.io/reload-renewables/domestic.html): Solar and battery for homes.
+- [Businesses](https://stewraw25.github.io/reload-renewables/commercial.html): Commercial solar and battery.
+
+## Areas
+
+- [Wrexham](https://stewraw25.github.io/reload-renewables/wrexham.html): The Wrexham office.
+- [Chester](https://stewraw25.github.io/reload-renewables/chester.html): Chester, covered from the Wrexham office.
+- [North Wales](https://stewraw25.github.io/reload-renewables/north-wales.html): Places named in North Wales.
+
+## Company and policies
+
+- [About](https://stewraw25.github.io/reload-renewables/about.html)
+- [Mission](https://stewraw25.github.io/reload-renewables/mission.html)
+- [Warranty and Gold Care](https://stewraw25.github.io/reload-renewables/warranty.html)
+- [Funding and VAT](https://stewraw25.github.io/reload-renewables/funding.html)
+- [Finance](https://stewraw25.github.io/reload-renewables/finance.html)
+- [Contact and quotation form](https://stewraw25.github.io/reload-renewables/contact.html)
+- [Privacy](https://stewraw25.github.io/reload-renewables/privacy.html)
+
+## Sitemap
+
+- [sitemap.xml](https://stewraw25.github.io/reload-renewables/sitemap.xml)
