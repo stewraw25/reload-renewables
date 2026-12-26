@@ -1472,3 +1472,11 @@ a.mission-download {
   text-decoration: none;
 }
 a.mission-download:hover { background: #005f88; color: #fff; }
+
+/* Dec 2026 polish: contrast fixes that earlier rules overrode. */
+/* The estimator label sits on a pale green tint. main .text-emerald-500 made it #0077a8 (about 4.4:1). */
+main .bg-emerald-500\/10.text-emerald-500 { color: #047857; }
+/* Small blue labels in the navy page hero were darkened to #0077a8 (about 3.6:1). Keep the brand blue there, as on #home-hero. */
+.page-hero .text-\[\#00A3E0\] { color: #00A3E0; }
+/* Links inside the small package notes were only told apart by colour (about 1.5:1 against the surrounding text). */
+.package-note a { text-decoration: underline; text-underline-offset: 2px; }

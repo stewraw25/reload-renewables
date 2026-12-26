@@ -411,7 +411,7 @@ BANDING: only the thinner cyan blue ring directly around the black pill (exact m
 DISPLAY SIZE: reduced further to max-w-[min(500px,60vw)] (per your feedback that the main logo is still a bit too big on the homepage). 
 BATTERY (perfected): tight crop around emoji content (425,684,600,808) + exact same height as R (batt_target_h = reload_h) + nudge +4 (reduced to move battery UP slightly). Full inspection confirms: entire emoji (including complete positive/terminal end) is perfectly visible with no cropping, no sharp cutoff. The emoji size now matches the R height. Battery bottom no longer overlaps the "R" of "Renewables". Source graphic + final composited both verified pixel-perfect. Small stamp locked (v=48); main always pulls battery crop + matching blue from it. Follows the uploaded reference image exactly for positioning. Ignore any white square in ref (positioning only). -->
       <div class="flex justify-center mb-3">
-        <img src="assets/images/logo-main.png?v=59" alt="Reload Renewables &amp; AC" class="max-w-[min(500px,60vw)] w-full h-auto" width="827" height="527">
+        <img src="assets/images/logo-main.png?v=59" srcset="assets/images/logo-main-420.webp 420w, assets/images/logo-main-500.webp 500w, assets/images/logo-main.png?v=59 827w" sizes="(max-width: 833px) 60vw, 500px" alt="Reload Renewables &amp; AC" class="max-w-[min(500px,60vw)] w-full h-auto" width="827" height="527" fetchpriority="high" decoding="async">
       </div>
       <div class="grid md:grid-cols-12 gap-x-12 items-center">
         <div class="md:col-span-7">
