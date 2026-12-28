@@ -44,6 +44,11 @@ Pre-launch note: this is a draft site and is set to noindex until launch. The pl
 - [Wrexham](https://stewraw25.github.io/reload-renewables/wrexham.html): The Wrexham office.
 - [Chester](https://stewraw25.github.io/reload-renewables/chester.html): Chester, covered from the Wrexham office.
 - [North Wales](https://stewraw25.github.io/reload-renewables/north-wales.html): Places named in North Wales.
+- [Solar and battery storage in North Wales](https://stewraw25.github.io/reload-renewables/solar-battery-north-wales.html): Regional hub for solar PV and home battery storage across North Wales, including Denbighshire, Ruthin, St Asaph, Llangollen and Conwy, linking to the four town pages. SP Energy Networks is the DNO. EV charger installation is not listed as a Reload service.
+- [Solar and battery storage in Wrexham](https://stewraw25.github.io/reload-renewables/solar-battery-wrexham.html): Solar PV and home battery storage for Wrexham, Gresford, Rossett, Marford, Llay and Chirk, from the Wrexham office. EV charger installation is not listed as a Reload service.
+- [Solar and battery storage in Chester and West Cheshire](https://stewraw25.github.io/reload-renewables/solar-battery-chester.html): Solar PV and home battery storage for Chester, Hoole, Upton, Tarporley, Ellesmere Port and West Cheshire, covered from the Wrexham office. EV charger installation is not listed as a Reload service.
+- [Solar and battery storage in Flintshire](https://stewraw25.github.io/reload-renewables/solar-battery-flintshire.html): Solar PV and home battery storage for Mold, Buckley, Hawarden, Deeside, Holywell and Flintshire. EV charger installation is not listed as a Reload service.
+- [Solar and battery storage in Oswestry and North Shropshire](https://stewraw25.github.io/reload-renewables/solar-battery-oswestry.html): Solar PV and home battery storage for Oswestry, Ellesmere, Whitchurch and North Shropshire. EV charger installation is not listed as a Reload service.
 
 ## Company and policies
 
