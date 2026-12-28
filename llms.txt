@@ -27,6 +27,18 @@ Pre-launch note: this is a draft site and is set to noindex until launch. The pl
 - [Homes](https://stewraw25.github.io/reload-renewables/domestic.html): Solar and battery for homes.
 - [Businesses](https://stewraw25.github.io/reload-renewables/commercial.html): Commercial solar and battery.
 
+## Care, checks and guides
+
+- [RELOAD Gold Care and orphan-system rescue](https://stewraw25.github.io/reload-renewables/gold-care.html): Optional aftercare plans and a one-off check for solar systems whose original installer has closed. Plan prices shown are launch-preview guide prices, not an offer.
+- [Solar MOT, inverter fault rescue and bird-proofing](https://stewraw25.github.io/reload-renewables/solar-services.html): Services for existing solar systems. Guide prices are launch-preview examples; bird-proofing is quoted by array size. Enquiries go to the contact page, and nothing is booked or charged online.
+- [Battery retrofit and inverter swap checker](https://stewraw25.github.io/reload-renewables/battery-retrofit.html): Five questions giving a guide result. Solar and battery quotes use the OpenSolar quotation form.
+- [Solar tariff and battery optimiser](https://stewraw25.github.io/reload-renewables/tariff-optimiser.html): An illustrative calculator, not a tariff quote.
+- [UK renewables guides](https://stewraw25.github.io/reload-renewables/guides.html): Research-based guides to solar diverters, home battery storage, smart EV chargers for solar and portable power stations.
+- [Solar diverters UK: myenergi eddi and Solar iBoost+](https://stewraw25.github.io/reload-renewables/guide-solar-diverters.html): How a diverter sends spare solar generation to a hot water cylinder, and how the two common UK options differ. Research-based, not a ranking.
+- [Home battery storage UK: retrofits and new systems](https://stewraw25.github.io/reload-renewables/guide-home-batteries.html): Adding a battery to existing solar, or choosing one with a new system. Reload fits Pylontech on Silver, BYD on Gold and Tesla Powerwall 3 on Platinum, sized on survey.
+- [Smart EV chargers for solar UK: zappi, Hypervolt and Ohme](https://stewraw25.github.io/reload-renewables/guide-ev-chargers.html): Solar-aware and tariff-aware charging, and what to compare before choosing a home charger. EV charger installation is not listed as a Reload service.
+- [Portable power stations for UK home backup](https://stewraw25.github.io/reload-renewables/guide-portable-power.html): What a portable power station can and cannot do at home, how to compare capacity and output, and safety notes.
+
 ## Areas
 
 - [Wrexham](https://stewraw25.github.io/reload-renewables/wrexham.html): The Wrexham office.

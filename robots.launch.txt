@@ -1,0 +1,41 @@
+# Launch-day robots.txt for Reload Renewables & AC. NOT served: this file is a reference copy.
+# Planned go-live is 27 January 2027 on reloadrenewables.com, only when Stewart says go (see LAUNCH-READINESS.md).
+# On launch day, after the domain swap and after noindex, nofollow is removed from the pages,
+# replace the contents of robots.txt with everything below the line marked COPY FROM HERE.
+# Until then robots.txt keeps "User-agent: * / Disallow: /".
+# Do not submit the preview to IndexNow while pages are noindex.
+# ----- COPY FROM HERE -----
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: *
+Allow: /
+
+Sitemap: https://reloadrenewables.com/sitemap.xml

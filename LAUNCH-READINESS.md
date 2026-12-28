@@ -28,7 +28,7 @@ Planned go-live: 27 January 2027, on reloadrenewables.com (without www), as reco
 1. Point reloadrenewables.com at GitHub Pages and add the CNAME. Do not do this before launch.
 2. Swap canonicals, Open Graph URLs, sitemap, schema URLs and llms.txt links from `stewraw25.github.io/reload-renewables` to `https://reloadrenewables.com`.
 3. Remove `noindex, nofollow` from pages that should be indexed. Keep 404 out of the index. Decide whether Our Work and Projects stay noindex while they are empty.
-4. Change robots.txt to allow crawling, name Bingbot and the AI search crawlers (OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended), and keep the sitemap line.
+4. Change robots.txt to allow crawling, name Bingbot and the AI search crawlers (OAI-SearchBot, ChatGPT-User, PerplexityBot, ClaudeBot, Google-Extended), and keep the sitemap line. The ready-made file is `robots.launch.txt`: copy everything below its COPY FROM HERE line into `robots.txt`. It names Googlebot, `ingbot, OAI-Search`ot, ChatGPT-User, GPT`ot, Perplexity`ot, Claude`ot, Claude-Search`ot, Applebot and Google-Extended, and points the sitemap at reloadrenewables.com.
 5. Update `site.webmanifest` start_url and scope to `/`.
 6. Add the site to Google Search Console and Bing Webmaster Tools, submit the sitemap, and set up Bing Places. Add IndexNow if wanted.
 7. Add analytics only after the domain cutover, as agreed.
