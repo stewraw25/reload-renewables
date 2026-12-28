@@ -173,8 +173,21 @@
     ac: "Air conditioning",
     heat: "Heat pump (coming soon)",
     servicing: "Servicing",
-    other: "Something else"
+    other: "Something else",
+    "gold-care": "RELOAD Gold Care",
+    "orphan-rescue": "Orphan-system rescue",
+    "tariff-tune-up": "Tariff and battery tune-up",
+    "solar-mot": "Solar MOT and health check",
+    "inverter-rescue": "Inverter fault rescue",
+    "bird-proofing": "Solar panel bird-proofing"
   };
+
+  // Care and service enquiries are arranged by phone or email, like servicing.
+  var CARE_KEYS = ["gold-care", "orphan-rescue", "tariff-tune-up", "solar-mot", "inverter-rescue", "bird-proofing"];
+
+  function isCare(key) {
+    return CARE_KEYS.indexOf(key) !== -1;
+  }
 
   function knownKeys(list) {
     return list.filter(function (key) { return SERVICE_NAMES[key]; });
@@ -227,6 +240,9 @@
     if (keys.indexOf("servicing") !== -1) {
       extra += " Servicing is arranged by phone or email, not by the quotation form.";
     }
+    if (keys.some(isCare)) {
+      extra += " Care and service enquiries are arranged by phone or email.";
+    }
     return "The quotation form is below. Nothing has been sent. Chosen services: " + enquiryLabel(keys) + "."
       + extra
       + " If you email instead, the subject is “" + enquirySubject(keys) + "”: <a href=\"" + mailtoEnquiry(keys) + "\">hello@reloadrenewables.com</a>.";
@@ -234,6 +250,9 @@
 
   function emailNote(keys) {
     var extra = "";
+    if (keys.some(isCare)) {
+      extra += " Care and service enquiries are arranged by phone or email, not by the quotation form.";
+    }
     if (keys.indexOf("ac") !== -1) {
       extra += " For air conditioning, a room video is on the <a href=\"ac.html?enquiry=ac#ac-video\">air conditioning page</a>.";
     }
@@ -255,7 +274,7 @@
     var choice = document.getElementById("service-choice");
     var box = document.getElementById("service-several");
     if (!choice || !box) return;
-    choice.value = selectValueFor(keys);
+    choice.value = keys.length === 1 && isCare(keys[0]) ? "servicing" : selectValueFor(keys);
     box.hidden = choice.value !== "several";
     Array.prototype.forEach.call(box.querySelectorAll("input"), function (input) {
       input.checked = keys.indexOf(input.value) !== -1;

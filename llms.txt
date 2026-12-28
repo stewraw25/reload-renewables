@@ -27,6 +27,14 @@ Pre-launch note: this is a draft site and is set to noindex until launch. The pl
 - [Homes](https://stewraw25.github.io/reload-renewables/domestic.html): Solar and battery for homes.
 - [Businesses](https://stewraw25.github.io/reload-renewables/commercial.html): Commercial solar and battery.
 
+## Care, checks and guides
+
+- [RELOAD Gold Care and orphan-system rescue](https://stewraw25.github.io/reload-renewables/gold-care.html): Optional aftercare plans and a one-off check for solar systems whose original installer has closed. Plan prices shown are launch-preview guide prices, not an offer.
+- [Solar MOT, inverter fault rescue and bird-proofing](https://stewraw25.github.io/reload-renewables/solar-services.html): Services for existing solar systems. Guide prices are launch-preview examples; bird-proofing is quoted by array size. Enquiries go to the contact page, and nothing is booked or charged online.
+- [Battery retrofit and inverter swap checker](https://stewraw25.github.io/reload-renewables/battery-retrofit.html): Five questions giving a guide result. Solar and battery quotes use the OpenSolar quotation form.
+- [Solar tariff and battery optimiser](https://stewraw25.github.io/reload-renewables/tariff-optimiser.html): An illustrative calculator, not a tariff quote.
+- [UK renewables guides](https://stewraw25.github.io/reload-renewables/guides.html): Research-based guides to solar diverters, home battery storage, smart EV chargers for solar and portable power stations.
+
 ## Areas
 
 - [Wrexham](https://stewraw25.github.io/reload-renewables/wrexham.html): The Wrexham office.

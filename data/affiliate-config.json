@@ -1,0 +1,114 @@
+{
+  "_comment": "Central link file for the Reload Renewables guides and tariff optimiser. Every outbound product and supplier link on guides.html, the four guide pages and tariff-optimiser.html is set from here by assets/js/revenue.js. To switch a link to a live affiliate link (Awin, Impact or a direct programme), change only its \"url\" value. Keep URLs untagged until a programme is approved. Never use the closed Amazon Associates tag. If this file cannot be loaded, the plain manufacturer or supplier links written in the page HTML are used instead.",
+  "updated": "2026-12-28",
+  "affiliateLinksLive": false,
+  "disclosureResearch": "Research-based guide. We compared products from the manufacturers' own published information and from what Reload already fits. We have not independently tested every product listed, and this is not a ranking.",
+  "disclosureAffiliate": "Some links may become affiliate links. If they do, Reload may earn a commission if you buy through them, at no extra cost to you. Links currently go straight to the manufacturer or supplier, with no affiliate tracking.",
+  "links": {
+    "myenergi-eddi": {
+      "name": "myenergi eddi",
+      "url": "https://www.myenergi.com/product/eddi/",
+      "network": "none"
+    },
+    "marlec-iboost": {
+      "name": "Solar iBoost+",
+      "url": "https://www.marlec.co.uk/product/solar-iboost/",
+      "network": "none"
+    },
+    "myenergi-zappi": {
+      "name": "myenergi zappi",
+      "url": "https://www.myenergi.com/product/zappi-ev-charger/",
+      "network": "none"
+    },
+    "hypervolt": {
+      "name": "Hypervolt",
+      "url": "https://hypervolt.co.uk/en-GB/",
+      "network": "none"
+    },
+    "ohme": {
+      "name": "Ohme",
+      "url": "https://ohme-ev.com/",
+      "network": "none"
+    },
+    "pylontech": {
+      "name": "Pylontech",
+      "url": "https://en.pylontech.com.cn/",
+      "network": "none"
+    },
+    "byd-battery-box": {
+      "name": "BYD Battery-Box",
+      "url": "https://www.bydbatterybox.com/",
+      "network": "none"
+    },
+    "tesla-powerwall": {
+      "name": "Tesla Powerwall",
+      "url": "https://www.tesla.com/en_gb/powerwall",
+      "network": "none"
+    },
+    "givenergy": {
+      "name": "GivEnergy",
+      "url": "https://givenergy.com/",
+      "network": "none"
+    },
+    "fox-ess": {
+      "name": "Fox ESS",
+      "url": "https://www.fox-ess.com/",
+      "network": "none"
+    },
+    "solax": {
+      "name": "SolaX Power",
+      "url": "https://www.solaxpower.com/",
+      "network": "none"
+    },
+    "ecoflow-uk": {
+      "name": "EcoFlow UK",
+      "url": "https://www.ecoflow.com/uk",
+      "network": "none"
+    },
+    "anker-uk": {
+      "name": "Anker UK",
+      "url": "https://www.anker.com/uk",
+      "network": "none"
+    },
+    "jackery": {
+      "name": "Jackery",
+      "url": "https://www.jackery.com/",
+      "network": "none"
+    },
+    "bluetti": {
+      "name": "BLUETTI",
+      "url": "https://www.bluettipower.com/",
+      "network": "none"
+    }
+  },
+  "supplierReferrals": [
+    {
+      "id": "octopus",
+      "name": "Octopus Energy",
+      "url": "https://octopus.energy/",
+      "network": "none",
+      "note": "Supplier site. Check current import and export tariffs for your postcode."
+    },
+    {
+      "id": "ovo",
+      "name": "OVO Energy",
+      "url": "https://www.ovoenergy.com/",
+      "network": "none",
+      "note": "Supplier site. Check current import and export tariffs for your postcode."
+    },
+    {
+      "id": "edf",
+      "name": "EDF Energy",
+      "url": "https://www.edfenergy.com/",
+      "network": "none",
+      "note": "Supplier site. Check current import and export tariffs for your postcode."
+    },
+    {
+      "id": "british-gas",
+      "name": "British Gas",
+      "url": "https://www.britishgas.co.uk/",
+      "network": "none",
+      "note": "Supplier site. Check current import and export tariffs for your postcode."
+    }
+  ]
+}
