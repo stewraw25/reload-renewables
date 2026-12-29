@@ -611,32 +611,6 @@
     });
   }
 
-  var menuBtn = document.getElementById("mobile-menu-btn");
-  var menu = document.getElementById("mobile-menu");
-  if (menuBtn && menu) {
-    menuBtn.setAttribute("aria-controls", "mobile-menu");
-    function syncMenu() {
-      var open = !menu.classList.contains("hidden");
-      menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
-      menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
-    }
-    syncMenu();
-    document.addEventListener("click", function () {
-      syncMenu();
-    });
-    document.addEventListener("keydown", function (event) {
-      if (event.key !== "Escape" || menu.classList.contains("hidden")) return;
-      menu.classList.add("hidden");
-      var icon = menuBtn.querySelector("i");
-      if (icon) {
-        icon.classList.add("fa-bars");
-        icon.classList.remove("fa-times");
-      }
-      syncMenu();
-      menuBtn.focus();
-    });
-  }
-
   var video = document.getElementById("hero-video");
   if (!video) return;
   if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -676,5 +650,172 @@
   window.addEventListener("load", function () {
     if ("requestIdleCallback" in window) requestIdleCallback(start, { timeout: 2000 });
     else setTimeout(start, 400);
+  });
+})();
+
+(function () {
+  var header = document.getElementById("site-header");
+  var menuBtn = document.getElementById("mobile-menu-btn");
+  var menu = document.getElementById("mobile-menu");
+  var lastMenuFocus = null;
+  var closeTimer = 0;
+
+  function pageName() {
+    var name = (location.pathname || "").split("/").pop();
+    return name || "index.html";
+  }
+
+  function currentKey(page) {
+    if (page === "index.html") return "index.html";
+    if (page.indexOf("solar-battery-") === 0 || page === "solar-services.html") return "solar.html";
+    if (page === "battery-retrofit.html") return "battery.html";
+    if (page.indexOf("guide-") === 0 || page === "tariff-optimiser.html") return "guides.html";
+    if (page === "our-work.html" || page === "projects.html") return "about.html";
+    return page;
+  }
+
+  function markCurrent() {
+    var key = currentKey(pageName());
+    var links = document.querySelectorAll("#site-header a[href], #mobile-menu a[href]");
+    Array.prototype.forEach.call(links, function (link) {
+      var href = (link.getAttribute("href") || "").split("#")[0].split("?")[0];
+      if (!href || href.indexOf("tel:") === 0 || href.indexOf("mailto:") === 0) return;
+      if (link.hasAttribute("data-quote")) return;
+      if (href === key) link.setAttribute("aria-current", "page");
+      else if (link.getAttribute("aria-current") === "page" && href !== key) link.removeAttribute("aria-current");
+    });
+    var drops = document.querySelectorAll(".nav-drop");
+    Array.prototype.forEach.call(drops, function (drop) {
+      var btn = drop.querySelector(".nav-drop-btn");
+      var hit = drop.querySelector('[aria-current="page"]');
+      if (btn) btn.classList.toggle("is-current", !!hit);
+    });
+  }
+
+  function focusables(root) {
+    var nodes = root.querySelectorAll("a[href], button:not([disabled])");
+    return Array.prototype.filter.call(nodes, function (el) {
+      return el.getClientRects().length > 0;
+    });
+  }
+
+  function setMenu(open) {
+    if (!menuBtn || !menu) return;
+    window.clearTimeout(closeTimer);
+    menuBtn.setAttribute("aria-expanded", open ? "true" : "false");
+    menuBtn.setAttribute("aria-label", open ? "Close menu" : "Open menu");
+    document.body.classList.toggle("menu-open", open);
+    if (open) {
+      lastMenuFocus = document.activeElement;
+      if (header) {
+        document.documentElement.style.setProperty("--header-h", header.getBoundingClientRect().bottom + "px");
+      }
+      menu.hidden = false;
+      window.requestAnimationFrame(function () {
+        menu.classList.add("is-open");
+        var first = menu.querySelector("a, button");
+        if (first) first.focus();
+      });
+      return;
+    }
+    menu.classList.remove("is-open");
+    var reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    closeTimer = window.setTimeout(function () {
+      if (!menu.classList.contains("is-open")) menu.hidden = true;
+    }, reduce ? 0 : 220);
+    if (lastMenuFocus && typeof lastMenuFocus.focus === "function") lastMenuFocus.focus();
+    else menuBtn.focus();
+  }
+
+  function closeDrops(except) {
+    var drops = document.querySelectorAll(".nav-drop");
+    Array.prototype.forEach.call(drops, function (drop) {
+      if (except && drop === except) return;
+      var btn = drop.querySelector(".nav-drop-btn");
+      var panel = drop.querySelector(".nav-drop-panel");
+      drop.classList.remove("is-open");
+      if (btn) btn.setAttribute("aria-expanded", "false");
+      if (panel) panel.hidden = true;
+    });
+  }
+
+  markCurrent();
+
+  if (header) {
+    var onScroll = function () {
+      header.classList.toggle("is-scrolled", window.scrollY > 8);
+    };
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+  }
+
+  if (menuBtn && menu) {
+    menu.hidden = true;
+    menuBtn.setAttribute("aria-controls", "mobile-menu");
+    menuBtn.setAttribute("aria-expanded", "false");
+    menuBtn.addEventListener("click", function (event) {
+      event.stopPropagation();
+      setMenu(menu.hidden || !menu.classList.contains("is-open"));
+    });
+    menu.addEventListener("click", function (event) {
+      if (event.target.closest("a")) setMenu(false);
+    });
+  }
+
+  var dropButtons = document.querySelectorAll(".nav-drop-btn");
+  Array.prototype.forEach.call(dropButtons, function (btn) {
+    btn.addEventListener("click", function (event) {
+      event.stopPropagation();
+      var drop = btn.closest(".nav-drop");
+      var panel = drop && drop.querySelector(".nav-drop-panel");
+      var open = btn.getAttribute("aria-expanded") === "true";
+      closeDrops();
+      if (!open && drop && panel) {
+        drop.classList.add("is-open");
+        btn.setAttribute("aria-expanded", "true");
+        panel.hidden = false;
+      }
+    });
+  });
+
+  document.addEventListener("click", function (event) {
+    if (!event.target.closest(".nav-drop")) closeDrops();
+    if (menu && menu.classList.contains("is-open") && !event.target.closest("#site-header")) {
+      setMenu(false);
+    }
+  });
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape") {
+      if (menu && menu.classList.contains("is-open")) {
+        event.preventDefault();
+        setMenu(false);
+        return;
+      }
+      var openDrop = document.querySelector(".nav-drop.is-open .nav-drop-btn");
+      if (openDrop) {
+        closeDrops();
+        openDrop.focus();
+      }
+      return;
+    }
+    if (event.key !== "Tab" || !menu || !menu.classList.contains("is-open")) return;
+    var items = focusables(header || menu);
+    if (!items.length) return;
+    var first = items[0];
+    var last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+
+  window.addEventListener("resize", function () {
+    if (window.matchMedia("(min-width: 1180px)").matches && menu && menu.classList.contains("is-open")) {
+      setMenu(false);
+    }
   });
 })();
