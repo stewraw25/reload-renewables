@@ -1726,10 +1726,22 @@ footer .footer-col a {
   display: block;
   min-height: 2.5rem;
   white-space: normal;
-  overflow-wrap: anywhere;
+  overflow-wrap: break-word;
   line-height: 1.35;
   padding-top: 0.55rem;
   padding-bottom: 0.55rem;
+}
+footer .footer-col a[href^="mailto:"] { overflow-wrap: anywhere; }
+footer .footer-copy {
+  grid-column: 1 / -1;
+  margin-top: 0.25rem;
+}
+@media (min-width: 768px) {
+  footer .grid.md\:grid-cols-12 {
+    grid-template-columns: minmax(0, 1.45fr) repeat(3, minmax(0, 1fr)) minmax(13.5rem, 1.2fr);
+  }
+  footer .md\:col-span-4,
+  footer .md\:col-span-2 { grid-column: auto; }
 }
 @media (min-width: 1180px) {
   .site-header-inner { padding: 0.45rem 1.5rem; min-height: 4.75rem; }
