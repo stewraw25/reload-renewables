@@ -193,67 +193,80 @@
 <body class="has-cookie-notice tail-container bg-slate-50 text-slate-900 pb-24 md:pb-0">
   <a class="skip-link" href="#main">Skip to content</a>
 <!-- OpenSolar widget handles quote buttons via the quotation form popup. -->
-  <!-- Navigation (clean single bar - professional symmetrical layout with centered menu, forced single-line brand, and clear button styling/hovers per feedback) -->
-  <nav class="bg-white sticky top-0 z-50" aria-label="Primary">
-    <div class="max-w-7xl mx-auto px-4 md:px-6">
-      <div class="flex items-center h-20">
-        <!-- Logo + brand (LOCKED stamp v=47; smaller logo + responsive text to guarantee one line; flex-shrink to protect from menu pressure) -->
-        <a href="index.html" class="flex items-center gap-x-2 flex-shrink-0">
-          <img src="assets/images/logo-reload-stamp-192.png" alt="Reload Renewables &amp; AC" class="h-10 w-10 md:h-11 md:w-11 rounded-full object-contain" width="192" height="192">
-          <div class="font-semibold text-xl md:text-2xl lg:text-2xl tracking-tighter heading-font whitespace-nowrap flex-shrink-0">Reload Renewables <span class="text-[#00A3E0]">&amp; AC</span></div>
-        </a>
-
-        <!-- Desktop Menu - centered in the space between left brand and right CTAs for true symmetry. Subtle padded bg on hover makes links feel like interactive buttons. -->
-        <div class="hidden md:flex flex-1 site-nav"><div class="nav-products"><a href="solar.html" class="nav-link">Solar</a><a href="battery.html" class="nav-link">Battery</a><a href="heat-pumps.html" class="nav-link">Heat Pumps</a><a href="ac.html" class="nav-link">AC</a></div><span class="nav-divider" aria-hidden="true"></span><a href="services.html" class="nav-link nav-servicing">Servicing</a><span class="nav-divider" aria-hidden="true"></span><div class="nav-who"><a href="domestic.html" class="nav-link">Domestic</a><a href="commercial.html" class="nav-link">Commercial</a><a href="about.html" class="nav-link">About</a></div><span class="nav-divider" aria-hidden="true"></span><a href="mission.html" class="nav-link nav-mission">Mission</a><a href="contact.html" class="nav-link nav-contact">Contact</a></div>
-
-        <!-- CTA Buttons - clearly styled as buttons (bordered pill for quick Call, filled accent rounded for Get Quote). Professional and tappable. -->
-        <div class="hidden md:flex items-center gap-x-2 flex-shrink-0">
-          <a href="tel:01978809500" 
-             class="flex items-center gap-x-1.5 px-4 py-2 text-sm font-semibold text-slate-700 hover:bg-slate-100 hover:border-slate-300 rounded-full transition-all border border-slate-200 whitespace-nowrap"
-             title="Call us now">
-            <i class="fas fa-phone text-[#00A3E0]" aria-hidden="true"></i>
-            <span>(01978) 809 500</span>
-          </a>
-          <a href="contact.html#quote" class="accent-btn text-white px-6 py-2.5 rounded-full text-sm font-semibold" data-quote="picker">Get Quote</a>
-        </div>
-
-        <button id="mobile-menu-btn" class="md:hidden w-11 h-11 flex items-center justify-center text-2xl" aria-label="Open menu" aria-expanded="false"><i class="fas fa-bars" aria-hidden="true"></i></button>
-      </div>
-    </div>
-
-    <!-- Thin black strip below the white header (as requested - thin black band) -->
-    <div class="h-0.5 bg-black"></div>
-
-    <!-- Mobile Menu (each item is a clear tappable rounded button row) -->
-    <div id="mobile-menu" class="hidden md:hidden border-t px-6 py-6 bg-white">
-      <div class="flex flex-col gap-y-1 text-base font-medium">
-        <p class="mobile-nav-label">Products</p>
-        <a href="solar.html" class="mobile-nav-link mobile-nav-link--product">Solar</a>
-        <a href="battery.html" class="mobile-nav-link mobile-nav-link--product">Battery</a>
-        <a href="heat-pumps.html" class="mobile-nav-link mobile-nav-link--product">Heat Pumps</a>
-        <a href="ac.html" class="mobile-nav-link mobile-nav-link--product">AC</a>
-        <p class="mobile-nav-label">Servicing</p>
-        <a href="services.html" class="mobile-nav-link mobile-nav-link--service">Servicing</a>
-        <a href="gold-care.html" class="mobile-nav-link mobile-nav-link--service">Gold Care</a>
-        <a href="guides.html" class="mobile-nav-link mobile-nav-link--service">Guides</a>
-        <p class="mobile-nav-label">Who it is for</p>
-        <a href="domestic.html" class="mobile-nav-link mobile-nav-link--who">Domestic</a>
-        <a href="commercial.html" class="mobile-nav-link mobile-nav-link--who">Commercial</a>
-        
-        <a href="about.html" class="mobile-nav-link mobile-nav-link--who">About</a>
-        <p class="mobile-nav-label">Company</p>
-        <a href="mission.html" class="mobile-nav-link mobile-nav-link--mission">Mission</a>
-        <a href="contact.html" class="mobile-nav-link mobile-nav-link--contact">Contact</a>
-        <div class="pt-4 mt-3 border-t flex flex-col gap-y-3">
-          <a href="tel:01978809500" class="flex items-center justify-center gap-x-2 px-4 py-3 border border-slate-300 rounded-2xl font-semibold">
-            <i class="fas fa-phone" aria-hidden="true"></i>
-            <span>(01978) 809 500</span>
-          </a>
-          <a href="contact.html#quote" class="accent-btn text-white text-center px-4 py-3.5 rounded-2xl font-semibold" data-quote="picker">Get Quote</a>
+  <header class="site-header" id="site-header">
+    <div class="site-header-inner">
+      <a href="index.html" class="site-brand">
+        <img src="assets/images/logo-reload-stamp-192.png" alt="Reload Renewables &amp; AC" width="192" height="192">
+        <span class="site-brand-name">Reload Renewables <span>&amp; AC</span></span>
+      </a>
+      <nav class="site-nav-desktop" aria-label="Primary">
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn is-current" aria-expanded="false" aria-controls="nav-services">Services<span class="nav-caret" aria-hidden="true"></span></button>
+        <div id="nav-services" class="nav-drop-panel" hidden>
+          <a href="solar.html" aria-current="page">Solar</a>
+          <a href="battery.html">Battery</a>
+          <a href="heat-pumps.html">Heat pumps</a>
+          <a href="ac.html">Air conditioning</a>
+          <a href="services.html">Servicing</a>
+          <a href="gold-care.html">Gold Care</a>
+          <a href="guides.html">Guides</a>
         </div>
       </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-audience">Homes &amp; business<span class="nav-caret" aria-hidden="true"></span></button>
+        <div id="nav-audience" class="nav-drop-panel" hidden>
+          <a href="domestic.html">Domestic</a>
+          <a href="commercial.html">Commercial</a>
+        </div>
+      </div>
+      <div class="nav-drop">
+        <button type="button" class="nav-drop-btn" aria-expanded="false" aria-controls="nav-about">About<span class="nav-caret" aria-hidden="true"></span></button>
+        <div id="nav-about" class="nav-drop-panel" hidden>
+          <a href="about.html">About</a>
+          <a href="mission.html">Mission</a>
+        </div>
+      </div>
+        <a href="contact.html" class="nav-text-link">Contact</a>
+      </nav>
+      <div class="site-header-cta">
+        <a href="tel:01978809500" class="header-call">Call (01978) 809 500</a>
+        <a href="contact.html#quote" class="header-quote" data-quote="picker">Get Quote</a>
+      </div>
+      <button type="button" id="mobile-menu-btn" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <svg class="menu-icon menu-icon-bars" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 7h16v2H4zm0 4h16v2H4zm0 4h16v2H4z"/></svg>
+        <svg class="menu-icon menu-icon-close" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.4 5 5 6.4 10.6 12 5 17.6 6.4 19 12 13.4 17.6 19 19 17.6 13.4 12 19 6.4 17.6 5 12 10.6z"/></svg>
+      </button>
     </div>
-  </nav>
+    <div id="mobile-menu" class="mobile-sheet" hidden>
+      <nav aria-label="Mobile">
+        <div class="mobile-sheet-grid">
+          <div>
+            <p class="mobile-nav-label">Services</p>
+            <a href="index.html" class="mobile-nav-link">Home</a>
+          <a href="solar.html" class="mobile-nav-link" aria-current="page">Solar</a>
+          <a href="battery.html" class="mobile-nav-link">Battery</a>
+          <a href="heat-pumps.html" class="mobile-nav-link">Heat pumps</a>
+          <a href="ac.html" class="mobile-nav-link">Air conditioning</a>
+          <a href="services.html" class="mobile-nav-link">Servicing</a>
+          <a href="gold-care.html" class="mobile-nav-link">Gold Care</a>
+          <a href="guides.html" class="mobile-nav-link">Guides</a>
+          </div>
+          <div>
+            <p class="mobile-nav-label">Company</p>
+          <a href="domestic.html" class="mobile-nav-link">Domestic</a>
+          <a href="commercial.html" class="mobile-nav-link">Commercial</a>
+          <a href="about.html" class="mobile-nav-link">About</a>
+          <a href="mission.html" class="mobile-nav-link">Mission</a>
+          <a href="contact.html" class="mobile-nav-link">Contact</a>
+          </div>
+        </div>
+        <div class="mobile-sheet-actions">
+          <a href="tel:01978809500" class="menu-call">Call (01978) 809 500</a>
+          <a href="contact.html#quote" class="menu-quote" data-quote="picker">Get Quote</a>
+        </div>
+      </nav>
+    </div>
+  </header>
 <main id="main" tabindex="-1">
 <nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a> <span aria-hidden="true">/</span> <span aria-current="page">Solar &amp; battery in North Wales</span></nav>
 <header class="page-hero">
@@ -401,7 +414,7 @@
           <div class="font-semibold text-white text-xl tracking-tight">Reload Renewables &amp; AC</div>
         </a>
         <p class="max-w-xs">Quality products, a high installation standard, and a calm service from the first visit to switch-on. Solar, battery and air conditioning in Wrexham, Chester and North Wales. Heat pumps are coming soon.</p>
-        <div class="care-marks">
+        <div class="care-marks mt-5">
           <div class="care-lockup badge-slot">
           <img class="care-seal" src="assets/images/gold-care-standard.svg" alt="RELOAD Gold Care Standard: quality products · 6-year warranty · aftercare" width="320" height="340" loading="lazy" decoding="async">
           <div class="care-lockup-copy">
@@ -425,15 +438,21 @@
         <a href="solar.html">Solar</a>
         <a href="battery.html">Battery</a>
         <a href="ac.html">Air conditioning</a>
+        <a href="heat-pumps.html">Heat pumps (coming soon)</a>
         <a href="services.html">Servicing</a>
-        <a href="gold-care.html">Gold Care and orphan-system rescue</a>
+        <a href="domestic.html">Domestic</a>
+        <a href="commercial.html">Commercial</a>
+      </div>
+      <div class="md:col-span-2 footer-col">
+        <div class="font-semibold text-white tracking-wide mb-4 text-xs">AFTERCARE</div>
+        <a href="gold-care.html">Gold Care</a>
         <a href="solar-services.html">Solar MOT and services</a>
         <a href="battery-retrofit.html">Battery retrofit checker</a>
         <a href="tariff-optimiser.html">Tariff optimiser</a>
         <a href="guides.html">UK renewables guides</a>
-        <a href="heat-pumps.html">Heat pumps (coming soon)</a>
-        <a href="domestic.html">Domestic</a>
-        <a href="commercial.html">Commercial</a>
+        <a href="warranty.html">Warranty and Gold Care</a>
+        <a href="finance.html">Finance</a>
+        <a href="funding.html">Funding</a>
       </div>
       <div class="md:col-span-2 footer-col">
         <div class="font-semibold text-white tracking-wide mb-4 text-xs">AREAS</div>
@@ -445,12 +464,6 @@
         <a href="solar-battery-chester.html">Solar &amp; battery in Chester</a>
         <a href="solar-battery-flintshire.html">Solar &amp; battery in Flintshire</a>
         <a href="solar-battery-oswestry.html">Solar &amp; battery in Oswestry</a>
-      </div>
-      <div class="md:col-span-2 footer-col">
-        <div class="font-semibold text-white tracking-wide mb-4 text-xs">TRUST</div>
-        <a href="warranty.html">Warranty and Gold Care</a>
-        <a href="finance.html">Finance</a>
-        <a href="funding.html">Funding</a>
       </div>
       <div class="md:col-span-2 footer-col">
         <div class="font-semibold text-white tracking-wide mb-4 text-xs">COMPANY</div>
@@ -522,16 +535,7 @@
   </div>
 
   <script>
-    function initMobileMenu() {
-      const btn = document.getElementById('mobile-menu-btn');
-      const menu = document.getElementById('mobile-menu');
-      if (!btn || !menu) return;
-      btn.addEventListener('click', () => {
-        menu.classList.toggle('hidden');
-        const icon = btn.querySelector('i');
-        if (icon) { icon.classList.toggle('fa-bars'); icon.classList.toggle('fa-times'); }
-      });
-    }
+    function initMobileMenu() {}
     if (typeof window.initPrimeChatbot === 'function') window.initPrimeChatbot();
     window.addEventListener('DOMContentLoaded', initMobileMenu);
   </script>
